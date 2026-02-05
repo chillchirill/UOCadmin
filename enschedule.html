@@ -1,0 +1,118 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Розклад</title>
+    <link rel="stylesheet" href="chstyle.css">
+    <link rel="icon" href="./images/patric.jpg">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <script src="./modal/modal.js"></script>
+    <link rel="stylesheet" href="./modal/modal.css">
+    <style>
+        .photo-container-single, .article-text {
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <div class="language">
+        <a href="schedule.html">ukr</a> / <a href="enschedule.html">en</a>
+    </div>
+    <div class="headline">
+        <div class="head-1st">УКРАЇНСЬКА ПРАВОСЛАВНА ЦЕРКВА</div>
+        <div class="head-2nd">Парафія ПOKрови Пресвятої Богородиці</div>
+    </div>
+    
+        
+    <div class="bar-conteiner2">
+    
+    </div> 
+    <div class="all">
+        <div class="w3-bar w3-white bar-conteiner" id="bar-conteiner" style="max-width: 960px; margin: auto;">
+            <a href="index.html" class="w3-bar-item w3-button bar-link">Новини</a>
+            <a href="schedule.html" class="current w3-bar-item w3-button bar-link">Розклад богослужінь</a>
+            <a href="calendar.html" class="w3-bar-item w3-button bar-link">Календар</a>
+            <a href="contacts.html" class="w3-bar-item w3-button bar-link">Контакти</a>
+        </div>	
+	</div>
+    <div class="list-schedule">
+        <div class="holder">
+            <div class="element-day">
+                <div class="photo-container-single">
+                    <img src="./images/icons/01.12.2024.jpg">
+                    <button class="edit-button edit-button-photo" style="right: 5px; display: none;" onclick="changePhoto(this)">✏️</button>
+                    <input type="file" class="file-input" accept="image/*" />
+                </div>
+                <div class="article-text ">
+1 грудня 2024р, неділя
+Неділя 23 після П’ятидесятниці.
+Різдвяний піст. 
+Мч. Платона (302 або 306).
+
+9:30 ЧАСИ 
+10:00 ЛІТУРГІЯ. 
+
+Храм Miraculous Medal Church,
+Bird ave, храм святого Іосифа з лівої сторони від центрального храму
+                <button class="edit-button" contentEditable="false" onclick="changeTextSchedule(this)">✏️</button>
+                <button class="delete-btn" contentEditable="false" onclick="deletePost(this)">❌</button>
+                <button class="ok-schedule" contentEditable="false" style="display: none;">OK</button>
+                <button class="cancel-schedule" contentEditable="false" style="display: none;">Cancel</button>
+                </div>
+                    
+                
+            </div>
+            <div class="element-day">
+                <div class="photo-container-single">
+                    <img src="./images/calendar/04.12.2024.jpg">
+                    <button class="edit-button edit-button-photo" style="right: 5px; display: none;" onclick="changePhoto(this)">✏️</button>
+                    <input type="file" class="file-input" accept="image/*" />
+                </div>
+                <div class="article-text ">
+24 листопада 2024р, неділя
+Неділя 22 після П’ятидесятниці.
+Посту немає.
+Вмч. Мини (304)
+
+9:30 ЧАСИ 
+,
+10:00 ЛІТУРГІЯ. 
+
+Храм Miraculous Medal Church,
+Bird ave, храм святого Іосифа з лівої сторони від центрального храму
+                <button class="edit-button" contentEditable="false" onclick="changeTextSchedule(this)">✏️</button>
+                <button class="delete-btn" contentEditable="false" onclick="deletePost(this)">❌</button>
+                <button class="ok-schedule" contentEditable="false" style="display: none;">OK</button>
+                <button class="cancel-schedule" contentEditable="false" style="display: none;">Cancel</button>
+                </div>
+                    
+                
+            </div>
+            <div class="element-day">
+                <div class="photo-container-single">
+                    <img src="./images/icons/21.11.2024.jpg">
+                    <button class="edit-button edit-button-photo" style="right: 5px; display: none;" onclick="changePhoto(this)">✏️</button>
+                    <input type="file" class="file-input" accept="image/*" />
+                </div>
+                <div class="article-text ">
+21 листопада 2024р, четвер
+Собор Архістратига Михаїла та інших Небесних Сил безплотних. Архангелів Гавриїла, Рaфаїла, Уриїла, Селафіїла, Ієгудиїла, Варахіїла та Єреміїла.
+
+
+9:30 ЧАСИ 
+10:00 ЛІТУРГІЯ. 
+
+Храм Miraculous Medal Church,
+Bird ave, центральний храм
+                <button class="edit-button" contentEditable="false" onclick="changeTextSchedule(this)">✏️</button>
+                <button class="delete-btn" contentEditable="false" onclick="deletePost(this)">❌</button>
+                <button class="ok-schedule" contentEditable="false" style="display: none;">OK</button>
+                <button class="cancel-schedule" contentEditable="false" style="display: none;">Cancel</button>
+                </div>
+                    
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>

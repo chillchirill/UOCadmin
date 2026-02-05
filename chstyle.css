@@ -1,0 +1,323 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(255, 255, 255);
+    color: #00376a;
+}
+a, a:visited, a:hover, a:active {
+    text-decoration: none;
+    margin: auto;
+}
+.head-1st {
+    font-family: 'Open Sans', Arial, sans-serif; 
+    font-weight: 600;
+    font-size: 16px;
+    color: #0099FF;
+    text-shadow: 
+      -1px -1px 1px #FFFFFF, 
+       1px -1px 1px #FFFFFF,
+      -1px  1px 1px #FFFFFF, 
+       1px  1px 1px #FFFFFF;
+}
+.head-2nd {
+    font-family: 'Roboto', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    color: #0099FF;
+    position: relative;
+    text-shadow: 
+    1px 1px 2px #FFFFFF,
+    2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+.head-1st, .head-2nd{text-align: center;}
+.headline{
+  background-color: white;
+  box-shadow: 0px 2px 1px rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid #ddd;
+}
+.bar-link{
+  font-family: 'Roboto', Arial, sans-serif;
+  background: linear-gradient(to bottom, #ffffff, #c3c3c3); 
+  border: 1px solid #acacac;
+  border-radius: 2px; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2), inset 0 1px 2px rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  white-space: nowrap;
+  margin: 2px;
+}
+.current{
+  color: #FFFFFF !important;
+  background: linear-gradient(to bottom, #66BFFF, #0077CC);
+  border: 1px solid #005EA5;
+}
+div .current:hover {
+  background: linear-gradient(to bottom, #0077CC, #005EA5) !important;
+  margin-top: 2px;
+  margin-left: 2px;
+  color: #FFFFFF !important ;
+}
+.bar-link:hover {
+  background: linear-gradient(to bottom, #f1faff, #8dcdff);
+  margin-top: 2px;
+  margin-left: 2px;
+}
+.bar-link:active {
+  background: #005EA5;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.4); 
+}
+
+
+
+
+#overflow img {
+    width: 100%; /* Фото масштабується по ширині рамки */
+    height: 100%; /* Фото масштабується по висоті рамки */
+    object-fit: cover; /* Фото заповнює рамку, зберігаючи пропорції */
+    object-position: center; /* Початкове вирівнювання фото всередині рамки */
+}
+#slides{
+    max-width: 940px;
+}
+
+
+
+
+.limited {
+    max-height: 400px;
+    overflow: hidden;
+    position: relative;
+}
+.limited.l-200 {
+    max-height: 200px;
+}
+/* Add your sizes for text box */
+.limited.l-300 {
+    max-height: 300px;
+}
+.limited.l-400 {
+    max-height: 400px;
+}
+.limited .bottom {
+    position: absolute;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,1) 80%);
+    width: 100%;
+    height: 60px;
+    opacity: 1;
+    transition: .3s;
+}
+.read-more-checker {
+    opacity: 0;
+    position: absolute;
+}
+/* .read-more-checker:checked ~ .limited {
+    max-height: none;
+} */
+.limited:has(.read-more-checker:checked) {
+    max-height: none;
+}
+.read-more-checker:checked ~ .bottom {
+    display: none;
+}
+.read-more-checker ~ .read-more-button:before {
+    content: 'More »';
+}
+.read-more-checker:checked ~ .read-more-button:before {
+    content: 'Less «';
+}
+.read-more-button {
+    cursor: pointer;
+    position: absolute;
+    z-index: 3;
+    top: 10px;
+    right: 10px;
+    padding: 10px;
+    color: #777;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+
+.limited.expanded {
+    max-height: none;
+}
+
+.limited.expanded .bottom {
+    display: none;
+}
+
+
+
+
+.limited{
+    max-width: 940px;
+    width: 98%;
+    margin: auto;
+}
+.holder{
+    display: flex;
+    flex-direction: column;
+}
+.photo-container {
+  width: 100%; 
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-width: 340px;
+  margin: auto;
+}
+
+.photo-container img, .photo-container-single img, .photo-container-calendar img{
+  /* max-width: 500px; */
+  width: 100%;
+  object-fit: cover;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.topic{
+    width: 100%;
+}
+.article-text{
+    font-family: Arial, Helvetica, sans-serif;
+    white-space: pre-wrap;
+    word-wrap: break-word; 
+    overflow-wrap: break-word; 
+}
+
+/*schedule*/
+.list-schedule{
+    max-width: 940px;
+    margin: auto;
+}
+.photo-container-single{
+    width: 45%; 
+    overflow: hidden;
+}
+.element-day{
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid lightblue;
+}
+.element-day .article-text{
+    padding: 10px;
+    width: 45%;
+}
+.location-container{
+    max-width: 940px;
+    margin: auto;
+    margin-top: 30px;
+    padding: 10px;
+    border: 2px solid lightblue;
+    border-radius: 7px;
+}
+#map{
+    margin: auto;
+    width: 70%;
+    height: 500px;
+}
+@media (max-width: 500px) {
+    #map{
+        width: 100%;
+        height: 100vw;
+    }
+}
+.calendar-container{
+    max-width: 940px;
+    margin: auto;
+    margin-top: 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+.photo-container-calendar{
+    width: 300px;
+    overflow: hidden;
+    margin: auto;
+}
+.left-right{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.line-2{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    margin-bottom: 40px;
+}
+@media (min-width: 500px) {
+    .language{
+        position: absolute;
+        top: 5px;
+        right: 30px;
+        z-index: 4;
+    }
+}
+
+.language{
+    font-weight: bold;
+    color: #005EA5;
+}
+.language a{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 10px;
+    background-color: #f5f5f5;
+    border-radius: 5px; */
+  }
+  
+  
+  .buttons {
+    display: flex;
+    gap: 10px; /* Простір між кнопками */
+  }
+  
+  /* .buttons button {
+    cursor: pointer;
+    transition: background-color 0.15s; 
+    padding: 10px;
+    color: #777;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  } */
+  .more-button {
+    width: 75px;
+    white-space: nowrap;
+    cursor: pointer;
+    /* transition: background-color 0.15s; */
+    padding: 10px;
+    color: #777;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+.post-edit-button {
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+  /* .buttons button:hover {
+    background-color: #b5b5b5;
+    color: #323232;
+  } */
+
+@media (max-width: 400px) {
+    .mySwiper {
+        max-height: 250px;
+    }
+}
+

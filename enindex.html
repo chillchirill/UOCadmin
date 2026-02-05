@@ -1,0 +1,160 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>УКРАЇНСЬКА ПРАВОСЛАВНА ЦЕРКВА</title>
+    <link rel="stylesheet" href="chstyle.css">
+    <link rel="icon" href="./images/patric.jpg">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <script src="./modal/modal.js"></script>
+    <link rel="stylesheet" href="./modal/modal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!--styles for slider-->
+  <style>
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      background-position: center;
+      background-size: cover;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover; 
+    }
+  </style>
+</head>
+<body>
+    <div class="language">
+        <a href="index.html">ukr</a> / <a href="enindex.html">en</a>
+    </div>
+    <div class="headline">
+        <div class="head-1st">УКРАЇНСЬКА ПРАВОСЛАВНА ЦЕРКВА</div>
+        <div class="head-2nd">Парафія Покрови Пресвятої Богородиці</div>
+    </div>
+    
+        
+    <div class="bar-conteiner2">
+    
+    </div> 
+    <div class="all">
+    <div class="w3-bar w3-white bar-conteiner" id="bar-conteiner" style="max-width: 960px; margin: auto;">
+        <a href="enindex.html" class="current w3-bar-item w3-button bar-link">Новини</a>
+        <a href="enschedule.html" class="w3-bar-item w3-button bar-link">Розклад богослужінь</a>
+        <a href="encalendar.html" class="w3-bar-item w3-button bar-link">Календар</a>
+        <a href="encontacts.html" class="w3-bar-item w3-button bar-link">Контакти</a>
+    </div>
+	<!-- <article id="slider"> -->
+				<!-- Swiper -->
+      <div class="swiper mySwiper" style="max-height: 400px; max-width: 940px; ">
+        <div class="swiper-wrapper" id="swiper-top">
+          <div class="swiper-slide">
+            <img src="https://swiperjs.com/demos/images/nature-1.jpg" />
+            <button class="edit-button">✏️</button>
+            <button class="delete-btn">❌</button>
+            <input type="file" class="file-input" accept="image/*" />
+          </div>
+          <div class="swiper-slide">
+            <img src="https://swiperjs.com/demos/images/nature-2.jpg" />
+            <button class="edit-button">✏️</button>
+            <button class="delete-btn">❌</button>
+            <input type="file" class="file-input" accept="image/*" />
+          </div>
+          <div class="swiper-slide">
+            <img src="https://swiperjs.com/demos/images/nature-3.jpg" />
+            <button class="edit-button">✏️</button>
+            <button class="delete-btn">❌</button>
+            <input type="file" class="file-input" accept="image/*" />
+          </div>
+          <div class="swiper-slide">
+            <img src="https://swiperjs.com/demos/images/nature-4.jpg" />
+            <button class="edit-button">✏️</button>
+            <button class="delete-btn">❌</button>
+            <input type="file" class="file-input" accept="image/*" />
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+      <!-- Swiper JS -->
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <!-- Initialize Swiper -->
+    <!-- </article> -->
+	</div>
+    <div>
+        <div class="holder">
+            <div class="post-header-container">
+                <button onclick="createButtonClick()" class="margins-10 add-post-button">Add a post</button>
+                <button class="margins-10 add-photo-swiper">Add photo to swapper➕</button> 
+                <input type="file" class="add-file-input-swipper" accept="image/*" hidden>
+            </div>
+            <div class="limited l-400">
+                <!-- <input type="checkbox" class="read-more-checker" id="article-0"/>
+                <label for="article-0" class="read-more-button"></label> -->
+                <div class="container">
+                    <h3>Недільне Богослужіння Дублінської парафії УПЦ</h3>
+                    <div class="buttons">
+                      <button onclick="editButtonClick(this)" class="post-edit-button">✏️</button>
+                      <button onclick="deletePost(this)" class="post-edit-button">❌</button>
+
+                      <button onclick="displayPostFull(this)" class="more-button">More »</button>
+                    </div>
+                </div>
+                <div class="article-text">
+На Літургії цієї неділі зачитано уривок з Євангеліє про воскресіння дочки начальника синагоги Іаіра та зцілення жінки, яка 12 років страждала від кровотечі.
+
+Під час проповіді отець Іоанн наголосив, що кожна людина має різну віру.
+Начальник синагоги, який попри вчення, яке проповідував, послідував за Христом і довірив життя своєї дочки Богу. 
+Та приклад жінки, яка попри 12 років страждань вірила, що якщо лише торкнеться одежі Господньої - одужає.
+
+Такими Євангельськими прикладами Господь навчає довіряти своє життя Христу Богу. 
+
+За всі радощі і скорботи потрібно дякувати Богу. За те, що Господь поруч, простягає руку помочі кожному і наповнює душу благодаттю і любов'ю.
+
+Після Літургії віряни також мали змогу помолитися за спочилих рідних за Панихидою.
+                </div>
+                <div class="photo-container">
+                    <img src="./images/article-0/1.jpg">
+                    <img src="./images/article-0/2.jpg">
+                    <img src="./images/article-0/3.jpg">
+                    <img src="./images/article-0/4.jpg">
+                </div>
+                <div class="bottom"></div>
+            </div>
+            <div class="limited l-400">
+                <div class="container">
+                    <h3>Зі Святом Собору Архистратига Михаїла та інших Небесних Сил безплотних🙏💐</h3>
+                    <div class="buttons">
+                        <button onclick="editButtonClick(this)" class="post-edit-button">✏️</button>
+                        <!--не забуваємо що не можна змінювати структуру кнопок бо все рухне-->
+                        <button onclick="deletePost(this)" class="post-edit-button">❌</button>
+                        <button onclick="displayPostFull(this)" class="more-button">More »</button>
+                    </div>
+                </div>
+                <div class="article-text">
+Святкове Богослужіння Дублінської парафії проходило з особливим молитовним піднесенням. 
+Адже сьогодні кожен святкує День Ангела. Тому і молитви були сповнені особливою благодаттю😇
+
+За словом проповіді отець Іоанн привітав усіх із Днем Небесних покровителів і нагадав, що Господь та Його вірні помічники завжди поруч з нами. 
+Господь лише терпляче чекає нашого звернення.
+Нехай  молитвами і заступництвом Архангела Михаїла і всіх Небесних Сил Безплотних Божа благодать оселиться в кожному серці 🙏
+                </div>
+                <div class="photo-container">
+                    <img src="./images/article-1/1.jpg">
+                    <img src="./images/article-1/2.jpg">
+                    <img src="./images/article-1/3.jpg">
+                    <img src="./images/article-1/4.jpg">
+                </div>
+                <div class="bottom"></div>
+            </div>
+        </div>
+    </div>     
+</body>
+</html>

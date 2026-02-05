@@ -1,0 +1,156 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Напівпрозорий чорний фон */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999; /* Щоб поверх усього */
+    backdrop-filter: blur(5px);
+}
+
+/* Наш div, який залишиться активним */
+.modal {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    width: 50%;/* Ширина модалки */
+    max-height: 80vh; /* Щоб не займала весь екран */
+    overflow: auto; /* 🎯 Додаємо можливість прокрутки */
+    z-index: 1000;
+}
+
+@media (max-width: 900px) {
+    .modal {
+        width: 100%;
+        max-width: 500px; 
+    }
+}
+.photo-wrapper {
+    width: 100%;
+    position: relative;
+}
+
+
+.delete-btn {
+    position: absolute;
+    top: 10px;
+    right: 5px;
+    background: transparent;
+    color: red;
+    font-size: 24px;
+    border: none;
+    cursor: pointer;
+}
+
+.edit-button {
+    position: absolute;
+    top: 10px;
+    right: 32px;
+    font-size: 24px;
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+.file-input {
+    display: none;
+}
+.add-file-input {
+    display: none;
+}
+
+
+.add-photo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.add-button {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    outline: none;
+}
+
+
+
+
+/*Кнопка додати пост*/
+
+.post-header-container {
+    display: flex;
+    justify-content: center;
+    max-width: 940px;
+    padding: 10px;
+    margin: auto;
+}
+
+.add-post-button {
+    background-color: #3bac3b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px; 
+}
+
+.add-post-button:hover {
+    background-color: #116e11;
+}
+
+.border-color-input {
+    border-style: solid;
+    border-color: green;
+}
+
+.add-photo-swiper {
+    background-color: #3bac3b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px; 
+}
+.add-photo-swiper:hover {
+    background-color: #116e11;
+}
+
+
+.ok-schedule {
+    position: absolute;
+    bottom: 5px;
+    right: 100px;
+    background: transparent;
+    color: rgb(19, 153, 19);
+    /* font-size: 24px; */
+    /* border: none; */
+    cursor: pointer;
+    border-radius: 3px;
+    z-index: 3;
+}
+.cancel-schedule {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background: transparent;
+    color: red;
+    /* font-size: 24px; */
+    /* border: none; */
+    cursor: pointer;
+    border-radius: 3px;
+    z-index: 3;
+}
+.margins-10{
+    margin-left: 10px;
+    margin-right: 10px;
+}
